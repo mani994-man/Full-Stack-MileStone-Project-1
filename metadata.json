@@ -1,0 +1,5 @@
+{
+  "name": "EventHub: End-to-End Event Lifecycle & Ticketing Platform",
+  "description": "A comprehensive platform for managing events, booking tickets with QR codes, and real-time analytics.",
+  "requestFramePermissions": []
+}
